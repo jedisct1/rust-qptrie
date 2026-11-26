@@ -5,7 +5,6 @@ version = "0.2.6"
 description = "QP-trie key-value map for prefix search and compact associative arrays"
 license = "ISC"
 authors = ["Frank Denis <github@pureftpd.org>"]
-homepage = "https://github.com/jedisct1/rust-qptrie"
 repository = "https://github.com/jedisct1/rust-qptrie"
 categories = ["algorithms", "data-structures"]
 
